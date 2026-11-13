@@ -44,3 +44,12 @@ ___
 Hyunhee Choi, Yunji Lee, and <U>Hayun Lee</U><br>
 *Journal of the Korean Data Analysis Society (JKDAS)*, 2023.
 
+
+
+## Patents
+___
+**Complexity-aware Slow-Fast Adaptation for Continual Learning Method, System, and Computer-Readable Storage Medium Recording the Same<br>**
+Republic of Korea, Patent Application No. 10-2026-0225055 (Pending).
+
+
+
