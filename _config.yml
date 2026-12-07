@@ -108,17 +108,31 @@ author:
   avatar           : "/images/It'sme.jpg"
   bio              : "Ph.D. Student at Chung-Ang University"
   location         : "Seoul, Korea"
-#   email            : 
   links:
     - label: "Email"
-      icon: "fas fa-fw fa-envelope-square"
-      url: "mailto:sksmslhy@cau.ac.kr"
-    #- label: "Website"
-    #  icon: "fas fa-fw fa-link"
-    #  url: "https://vllab.cau.ac.kr/"
-    #- label: "GitHub"
-    #  icon: "fab fa-fw fa-github"
-    #  url: "https://github.com/sksmslhy"
+      icon: "fas fa-envelope"
+      url: "mailto:hayun0406@cau.ac.kr"
+    - label: "Google Scholar"
+      icon: "fas fa-graduation-cap"
+      url: "https://scholar.google.co.kr/citations?user=GHIShgsAAAAJ&hl=ko"
+    - label: "GitHub"
+      icon: "fab fa-github"
+      url: "https://github.com/sksmslhy"
+    - label: "LinkedIn"
+      icon: "fab fa-linkedin"
+      url: "https://www.linkedin.com/in/hayun-lee/"
+
+# #   email            : 
+#   links:
+#     - label: "Email"
+#       icon: "fas fa-fw fa-envelope-square"
+#       url: "mailto:sksmslhy@cau.ac.kr"
+#     #- label: "Website"
+#     #  icon: "fas fa-fw fa-link"
+#     #  url: "https://vllab.cau.ac.kr/"
+#     - label: "GitHub"
+#      icon: "fab fa-fw fa-github"
+#      url: "https://github.com/sksmslhy"
 
 
 # Site Footer
