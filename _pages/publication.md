@@ -42,6 +42,11 @@ Kiseong Hong, <U>Hayun Lee</U>, and Eunwoo Kim<br>
 under review. [[Preprint](https://arxiv.org/abs/2612.06753)]<br>
 
 
+**Complexity-Aware Slow-Fast Adaptation for Continual Learning**<br>
+<U>Hayun Lee</U>, Kiseong Hong, and Eunwoo Kim<br>
+under review.
+
+
 
 ## Patents
 ___
