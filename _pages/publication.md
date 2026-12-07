@@ -14,7 +14,7 @@ Jiho Lee, <U>Hayun Lee</U>, Jonghyeon Kim, Kyungjae Lee, and Eunwoo Kim <br>
 
 **Dynamically Managing a Prompt Pool via Self-Enhancement in Continual Learning<br>**
 <U>Hayun Lee</U>\*, Kiseong Hong\*, Hwanhee Lee, Sungho Suh, and Eunwoo Kim<br>
-*Conference on Neural Information Processing Systems (NeurIPS) Workshop on Adaptive Foundation Models*, 2024. [[Paper](https://openreview.net/forum?id=GI6gHATAMt)]<br>
+*Conference on Neural Information Processing Systems (NeurIPS) Workshop on Adaptive Foundation Models*, 2024. [[Paper](https://openreview.net/pdf?id=GI6gHATAMt)]<br>
 
 **Enhancement of Knowledge Concept Maps Using Deductive Reasoning with Educational Data**<br>
 Hyunhee Choi, <U>Hayun Lee</U>, and Minjeong Lee<br>
