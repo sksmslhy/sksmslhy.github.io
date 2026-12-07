@@ -18,7 +18,7 @@ Jiho Lee, <U>Hayun Lee</U>, Jonghyeon Kim, Kyungjae Lee, and Eunwoo Kim <br>
 
 **Enhancement of Knowledge Concept Maps Using Deductive Reasoning with Educational Data**<br>
 Hyunhee Choi, <U>Hayun Lee</U>, and Minjeong Lee<br>
-*Generative Intelligence and Intelligent Tutoring Systems (ITS)*, 2024. [[paper](https://link.springer.com/chapter/10.1007/978-3-031-63028-6_9)]<br>
+*Generative Intelligence and Intelligent Tutoring Systems (ITS)*, 2024. [[Paper](https://link.springer.com/chapter/10.1007/978-3-031-63028-6_9)]<br>
 
 
 ## International Journal
